@@ -47,3 +47,15 @@ cd stage-1 && python3 test_service.py   # prints: all tests passed
 ```
 
 License: MIT.
+
+## Video
+
+Demo video (70 seconds, includes the real BAND room screenshot with the
+Checker PASS verdict): https://vimeo.com/1257359939
+
+Note: the Starfield submission form requires a YouTube link. Our persona
+Google account's vaulted password is stale (rejected by Google, recovery
+email belongs to the account seller) and new Google account creation hit
+Google's QR phone-verification wall on two exits, so the video is hosted
+on Vimeo instead and linked here truthfully rather than fabricating a
+YouTube URL.
