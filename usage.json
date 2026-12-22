@@ -1,0 +1,13 @@
+{
+  "run_date": "2026-12-22",
+  "room_id": "e5c0d535-06f6-4bc3-a94b-473bad7ca2d1",
+  "wall_time_minutes_approx": 5,
+  "cash_cost_usd": 0,
+  "seats": [
+    {"seat": "Planner", "harness": "band-sdk LangGraphAdapter", "model": "gemini-3.5-flash-lite", "tokens": "unmetered"},
+    {"seat": "Builder", "harness": "band-sdk LangGraphAdapter", "model": "gemini-3.5-flash-lite", "tokens": "unmetered"},
+    {"seat": "Checker", "harness": "band-sdk LangGraphAdapter", "model": "gemini-3.5-flash-lite", "tokens": "unmetered"},
+    {"seat": "Driver", "harness": "band-sdk LangGraphAdapter", "model": "none (deterministic)", "tokens": 0}
+  ],
+  "note": "Free-tier model key; seat runtime does not meter tokens, so no token estimate is claimed."
+}
